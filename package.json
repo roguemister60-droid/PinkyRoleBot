@@ -1,0 +1,13 @@
+
+{
+  "name": "pinky-role-bot",
+  "version": "1.0.0",
+  "description": "Steal a Pinky Discord role manager",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  }
+}
